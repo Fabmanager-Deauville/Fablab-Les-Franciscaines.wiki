@@ -21,10 +21,19 @@ Logiciel de modélisation 3D paramétrique, orienté pour les enfants/débutants
 ### [Openscad](http://www.openscad.org/)
 Logiciel de modélisation 3D paramétrique à base de code.
 
+### [Slicer Fusion 360](https://apps.autodesk.com/FUSION/en/Detail/Index?id=8699194120463301363&os=Win64&appLang=en)
+Trancheur de fichiers en 3D pour une découpe en 2D (découpe laser, minicut 2d+...)
+
 # Logiciels de pilotage
 
 ### [Cura](https://ultimaker.com/en/products/ultimaker-cura-software)
 Logiciel de pilotage gratuit des imprimantes 3D Ultimaker.
+
+### [Fil chaud 2D](https://cncfab.renaudiltis.com/telechargements.html)
+Logiciel de pilotage de la minicut 2D+
+
+### [Repetier-Host](https://www.repetier.com/download-now/)
+Logiciel de pilotage de la micro delta reprap.
 
 ### [Silhouette Studio](http://silhouettefr.fr/silhouette_studio.html)
 Logiciel de contrôle de la Cameo Silhouette
