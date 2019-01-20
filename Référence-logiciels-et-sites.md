@@ -10,7 +10,7 @@ Bibliothèque d'images vectorielles.
 
 # Logiciels de conception
 ### [Inkscape](https://inkscape.org/fr/)
-Logiciel de modélisation 2D.
+Logiciel de modélisation 2D libre sous licence [GNU](https://fr.wikipedia.org/wiki/Licence_publique_g%C3%A9n%C3%A9rale_GNU).
 
 ### [Onshape](https://www.onshape.com/)
 Logiciel de modélisation 3D paramétrique sur navigateur.
