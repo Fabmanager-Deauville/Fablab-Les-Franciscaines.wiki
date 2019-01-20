@@ -27,3 +27,4 @@ Logiciel de modélisation 3D paramétrique à base de code.
 Logiciel de pilotage gratuit des imprimantes 3D Ultimaker.
 
 ### [Silhouette Studio](http://silhouettefr.fr/silhouette_studio.html)
+Logiciel de contrôle de la Cameo Silhouette
