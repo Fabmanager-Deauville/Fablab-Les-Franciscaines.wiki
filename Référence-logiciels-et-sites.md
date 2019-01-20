@@ -15,6 +15,9 @@ Logiciel de modélisation 2D libre sous licence [GNU](https://fr.wikipedia.org/w
 ### [Onshape](https://www.onshape.com/)
 Logiciel de modélisation 3D paramétrique sur navigateur.
 
+### [Tinkercad](https://www.tinkercad.com/)
+Logiciel de modélisation 3D paramétrique, orienté pour les enfants/débutants.
+
 ### [Openscad](http://www.openscad.org/)
 Logiciel de modélisation 3D paramétrique à base de code.
 
