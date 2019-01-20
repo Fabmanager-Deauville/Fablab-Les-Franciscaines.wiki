@@ -21,6 +21,9 @@ Logiciel de modélisation 3D paramétrique, orienté pour les enfants/débutants
 ### [Openscad](http://www.openscad.org/)
 Logiciel de modélisation 3D paramétrique à base de code.
 
+### [Blender](https://www.blender.org/)
+Logiciel de modélisation 3D, orienté sur le cinéma d'animation.
+
 ### [Slicer Fusion 360](https://apps.autodesk.com/FUSION/en/Detail/Index?id=8699194120463301363&os=Win64&appLang=en)
 Trancheur de fichiers en 3D pour une découpe en 2D (découpe laser, minicut 2d+...)
 
