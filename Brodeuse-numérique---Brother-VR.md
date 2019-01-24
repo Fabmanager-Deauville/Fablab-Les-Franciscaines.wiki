@@ -28,5 +28,5 @@ Lancez depuis l'écran tactile la broderie.
 
 ## Préparation du fichier
 
-### Ouvrez PE-Design 
+### 1. Ouvrez PE-Design 
 
