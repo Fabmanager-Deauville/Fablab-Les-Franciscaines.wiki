@@ -13,7 +13,7 @@ Aiguille doit-être adapté au tissu que vous voulez utiliser.
 En suivant les instructions de la machine dans la partie aide : "?" insérer votre fil de broderie.
 
 ### 5. Mise en place du bras pour cadre de broderie
-Mettre le bras adapté à votre cadre de broderie. Deux tailles sont disponibles : petit et grand. Le cadre doit se clipser sans forcer. **Pensez à visser le bras**.
+Mettre le bras adapté à votre cadre de broderie. Deux tailles sont disponibles : petit et grand. Le cadre doit se clipser sans forcer. **Penser à visser le bras**.
 
 ### 6. Mettre stabilisateur et tissu dans le cadre de broderie
 Choisir le stabilisateur adapté à votre tissu. Poser votre tissu et le stabilisateur sur le cadre de broderie démonté. Avec la seconde partie du cadre, tendre l'ensemble. Serrer à peine le cadre de broderie **SANS FORCER** pour maintenir les pièces.
@@ -22,10 +22,14 @@ Choisir le stabilisateur adapté à votre tissu. Poser votre tissu et le stabili
 Poser le cadre dans le bras de la machine en vérifiant que tout est bien clipsé.
 
 ### 8. Lancer la broderie
-Lancez depuis l'écran tactile la broderie.
+Lancer depuis l'écran tactile la broderie.
+
+### 9. Si problème
+Vérifier enfilage
+Vérifier Tension
 
 # Préparation du fichier
 
-### 1. Ouvrez PE-Design 
+### 1. Ouvrir PE-Design 
 
-### 2. Importez votre fichier
+### 2. Importer votre fichier
