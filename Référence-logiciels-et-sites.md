@@ -27,7 +27,7 @@ Logiciel de modélisation 3D, orienté sur le cinéma d'animation.
 ### [Slicer Fusion 360](https://apps.autodesk.com/FUSION/en/Detail/Index?id=8699194120463301363&os=Win64&appLang=en)
 Trancheur de fichiers en 3D pour une découpe en 2D (découpe laser, minicut 2d+...)
 
-### [Zbrush €](http://pixologic.com/)
+### [Zbrush / €](http://pixologic.com/)
 Logiciel de modélisation 3D par simulation de manipulation de terre numérique.
 
 # Logiciels de pilotage
