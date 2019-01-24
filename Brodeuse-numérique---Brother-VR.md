@@ -11,4 +11,11 @@ Vérifier que la canette contient assez de fil. Si ce n'est pas le cas, penser �
 ### 3. Insérer son fil de broderie
 En suivant les instructions de la machine dans la partie aide : "?" insérer votre fil de broderie.
 
-### 
+### 4. Mise en place du bras pour cadre de broderie
+Mettre le bras adapté à votre cadre de broderie. Deux tailles sont disponibles : petit et grand.
+
+### 5. Mettre stabilisateur et tissu dans le cadre de broderie
+Choisir le stabilisateur adapté à votre tissu.
+
+### 6. Vérifier aiguille
+Aiguille doit-être adapté au tissu que vous voulez utiliser. 
