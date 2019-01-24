@@ -22,3 +22,11 @@ Choisir le stabilisateur adapté à votre tissu. Poser votre tissu et le stabili
 
 ### 7. Poser le cadre dans la machine
 Poser le cadre dans le bras de la machine en vérifiant que tout est bien clipsé.
+
+### 8. Lancer la broderie
+Lancez depuis l'écran tactile la broderie.
+
+## Préparation du fichier
+
+### Ouvrez PE-Design 
+
