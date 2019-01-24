@@ -28,7 +28,7 @@ Logiciel de modélisation 3D, orienté sur le cinéma d'animation.
 Trancheur de fichiers en 3D pour une découpe en 2D (découpe laser, minicut 2d+...)
 
 ### [Zbrush / €](http://pixologic.com/)
-Logiciel de modélisation 3D payant, par simulation de manipulation de terre numérique.
+Logiciel de modélisation 3D payant, par simulation de sculpture en terre numérique.
 
 # Logiciels de pilotage
 
