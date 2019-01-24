@@ -28,3 +28,4 @@ Lancez depuis l'écran tactile la broderie.
 
 ### 1. Ouvrez PE-Design 
 
+### 2. Importez votre fichier
