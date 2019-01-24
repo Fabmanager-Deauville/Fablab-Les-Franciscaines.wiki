@@ -6,4 +6,9 @@
 Il faut mettre une goutte d'huile dans la machine de manière régulière. 1 fois par jour si la machine tourne régulièrement, 1 fois par semaine si ce n'est que de manière occasionnelle.
 
 ### 2. Vérification de la canette
-Vérifier que la canette contient assez de fil. Si ce n'est pas le cas, penser à refiler une canette en suivant les instrctions de la machine dans la partie aide "?"
+Vérifier que la canette contient assez de fil. Si ce n'est pas le cas, penser à refiler une canette en suivant les instructions de la machine dans la partie aide : "?"
+
+### 3. Insérer son fil de broderie
+En suivant les instructions de la machine dans la partie aide : "?" insérer votre fil de broderie.
+
+### 
