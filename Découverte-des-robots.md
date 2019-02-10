@@ -1,3 +1,3 @@
-### Prise en main du Robomaker en contrôle direct.
-Découverte des possibilités.
-Essayer d'attraper un objet et de le déplacer ailleurs.
+# Prise en main du Robomaker en contrôle direct.
+Découverte des possibilités : déplacement, pinces...
+*Exercice :* Essayer d'attraper un objet et de le déplacer ailleurs.
