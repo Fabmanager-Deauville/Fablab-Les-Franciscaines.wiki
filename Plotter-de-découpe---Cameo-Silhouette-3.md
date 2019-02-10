@@ -9,3 +9,6 @@ Allumer la machine grâce au bouton situé sur son côté droit.
 * Positionner votre vinyle perpendiculaire à la machine en venant en buter sur la ligne bleue située à la gauche de celle-ci.
 * Rabaisser le bras de la machine en **le levant** afin de maintenir la matériau rentré
 * Appuyez sur *"charger"* afin d'entrainer le matériau. **À cette étape, pensez à guider le matériau en le maintenant et le poussant légèrement.**
+
+
+# Mise en place logiciel
