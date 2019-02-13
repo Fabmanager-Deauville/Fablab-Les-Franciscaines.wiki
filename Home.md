@@ -1,7 +1,6 @@
 # Bienvenue au fablab de Deauville !
 Sur le wiki du FabLab, vous trouverez un certains nombre de pages pour vous aider à naviguer dans le fablab. Que ce soit des aides pour les étapes de manipulation des machines ou les logiciels et sites référents
 ***
-
 ## [La charte du FabLab](https://github.com/Fabmanager-Deauville/FabLab-Deauville/wiki/Charte-Fablab)
 ## L'aide pour l'utilisation des machines
 * [**Brodeuse numérique**](https://github.com/Fabmanager-Deauville/FabLab-Deauville/wiki/Brodeuse-num%C3%A9rique---Brother-VR)
