@@ -24,3 +24,6 @@ Régler les paramètres de l'impression : épaisseur de couches, remplissage, pl
 ### 5. Vérifier le modèle
 Lancer *"prepare"* afin d'estimer le temps de travail et la quantité de matériau utilisée.
 Une fois l'estimation faite, **passer en mode *"Layer view"*. Parcourir les couches afin de vérifier qu'il n'y a pas d'ouvertures dans votre modèle.**
+
+### 6. Exporter le modèle pour impression
+Exporter sur clé USB ou via **Wifi** votre modèle pour l'impression.
