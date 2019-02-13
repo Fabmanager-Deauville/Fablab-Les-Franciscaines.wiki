@@ -20,6 +20,7 @@ Vérifier les dimensions de l'objet, son positionnement sur le plateau.
 
 ### 4. Paramétrer l'impression
 Régler les paramètres de l'impression : épaisseur de couches, remplissage, plateau, supports...
+Vous pouvez vous contenter des apramètres *"recommended"* pour une impression simple. Passez dans les paramètres avancés pour régler les épaisseurs de coques, les réglages de supports, la vitesse d'impression...
 
 ### 5. Vérifier le modèle
 Lancer *"prepare"* afin d'estimer le temps de travail et la quantité de matériau utilisée.
