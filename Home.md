@@ -6,3 +6,5 @@ Sur le wiki du FabLab, vous trouverez un certains nombre de pages pour vous aide
 * [**Imprimante 3D** - Ultimaker 3+](https://github.com/Fabmanager-Deauville/FabLab-Deauville/wiki/Imprimante-3D---Ultimaker-3)
 * [**Plotter de découpe** Cameo Silhouette 3](https://github.com/Fabmanager-Deauville/FabLab-Deauville/wiki/Plotter-de-d%C3%A9coupe---Cameo-Silhouette-3)
 ## [Les logiciels et sites référents](https://github.com/Fabmanager-Deauville/FabLab-Deauville/wiki/R%C3%A9f%C3%A9rence-logiciels-et-sites)
+
+***
