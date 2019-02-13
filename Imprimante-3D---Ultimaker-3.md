@@ -1,8 +1,26 @@
 # Mise en place de la machine
 
 ### 1. Vérifier le plateau
-Le plateau doit-être nettoyé. Enlevez toutes traces de résidus.
+Le plateau doit-être nettoyé. Enlevez toutes traces de résidus de colles avant de lancer l'impression.
 
 ### 2. Vérifier la bobine
-Vérifier que la bonne bobine est chargé dans le bon extrudeur (couleur, matériaux...).
-Sinon changez la.
+Vérifier que la ou les bonne bobine(s) chargée(s) correspond(ent) à vos besoins (couleur, matériaux...) et qu'il n'y a pas de noeuds dessus. 
+Sinon changer la bobine en conséquence en suivant les étapes sur l'écran de la machine.
+
+# Mise en place du logiciel
+
+### 1. Récupérer votre fichier
+Récupérer le fichier qui a été modélisé ou téléchargé.
+
+### 2. Oucrir Cura
+Ouvrir cura et y insérer votre fichier.
+
+### 3. Vérifier votre fichier
+Vérifier les dimensions de l'objet, son positionnement sur le plateau.
+
+### 4. Paramétrer l'impression
+Régler les paramètres de l'impression : épaisseur de couches, remplissage, plateau, supports...
+
+### 5. Vérifier le modèle
+Lancer *"prepare"* afin d'estimer le temps de travail et la quantité de matériau utilisée.
+Une fois l'estimation faite, **passer en mode *"Layer view"*. Parcourir les couches afin de vérifier qu'il n'y a pas d'ouvertures dans votre modèle.**
