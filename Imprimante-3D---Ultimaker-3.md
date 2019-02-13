@@ -12,7 +12,7 @@ Sinon changer la bobine en conséquence en suivant les étapes sur l'écran de l
 ### 1. Récupérer votre fichier
 Récupérer le fichier qui a été modélisé ou téléchargé.
 
-### 2. Oucrir Cura
+### 2. Ouvrir Cura
 Ouvrir cura et y insérer votre fichier.
 
 ### 3. Vérifier votre fichier
