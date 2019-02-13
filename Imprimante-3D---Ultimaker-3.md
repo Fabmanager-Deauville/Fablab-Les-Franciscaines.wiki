@@ -4,7 +4,7 @@
 Le plateau doit-être nettoyé. Enlevez toutes traces de résidus de colles avant de lancer l'impression.
 
 ### 2. Vérifier la bobine
-Vérifier que la ou les bonne bobine(s) chargée(s) correspond(ent) à vos besoins (couleur, matériaux...) et qu'il n'y a pas de noeuds dessus. 
+Vérifier que la ou les bonne bobine(s) chargée(s) correspond(ent) à vos besoins (couleur, matériaux...) et qu'il n'y a pas de nœuds. 
 Sinon changer la bobine en conséquence en suivant les étapes sur l'écran de la machine.
 
 # Mise en place du logiciel
