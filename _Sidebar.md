@@ -4,5 +4,5 @@
 # L'aide pour l'utilisation des machines
 ### [**Brodeuse numérique** - Brother VR](https://github.com/Fabmanager-Deauville/FabLab-Deauville/wiki/Brodeuse-num%C3%A9rique---Brother-VR)
 ### [**Imprimante 3D** - Ultimaker 3+](https://github.com/Fabmanager-Deauville/FabLab-Deauville/wiki/Imprimante-3D---Ultimaker-3)
-### [**Plotter de découpe** - Cameo Silhouette 3]()
+### [**Plotter de découpe** - Cameo Silhouette 3](https://github.com/Fabmanager-Deauville/FabLab-Deauville/wiki/Imprimante-3D---Ultimaker-3)
 ### [**Découpe à fil chaud** - Minicut2D+]()
