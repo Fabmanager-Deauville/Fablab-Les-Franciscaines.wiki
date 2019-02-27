@@ -2,7 +2,7 @@
 Sur le wiki du FabLab, vous trouverez un certains nombre de pages pour vous aider à naviguer dans le fablab. Que ce soit les conditions d'accès, des aides pour les étapes de manipulation des machines, les logiciels et sites référents ou la charte des Fablabs
 
 ## [La charte du FabLab](https://github.com/Fabmanager-Deauville/FabLab-Deauville/wiki/Charte-Fablab)
-## [Utiliser le Fablab](https://github.com/Fabmanager-Deauville/FabLab-Deauville/wiki/Utiliser-le-fablab)
+## [Participer au Fablab](https://github.com/Fabmanager-Deauville/FabLab-Deauville/wiki/Utiliser-le-fablab)
 ## L'aide pour l'utilisation des machines
 * [**Brodeuse numérique**](https://github.com/Fabmanager-Deauville/FabLab-Deauville/wiki/Brodeuse-num%C3%A9rique---Brother-VR)
 * [**Imprimante 3D** - Ultimaker 3+](https://github.com/Fabmanager-Deauville/FabLab-Deauville/wiki/Imprimante-3D---Ultimaker-3)
