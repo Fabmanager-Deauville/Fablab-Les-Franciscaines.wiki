@@ -35,6 +35,3 @@ Les designs et les procédés développés dans les Fab Labs peuvent être prot�
 
 Les activités commerciales peuvent être prototypées et incubées dans un Fab Lab, mais elles ne doivent pas entrer en conflit avec les autres usages, elles doivent croître au delà du Lab plutôt qu’en son sein, et il est attendu qu’elles bénéficient à leurs inventeurs, aux Labs, et aux réseaux qui ont contribué à leur succès.
 
-***
-
-## Comment utiliser le lieu ?
