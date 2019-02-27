@@ -23,7 +23,7 @@ Votre tissu doit se retrouver sur la partie basse du cadre de broderie (contre l
 Poser le cadre dans le bras de la machine en vérifiant que tout est bien clipsé.
 
 ### 8. Lancer la broderie
-Lancer depuis l'écran tactile la broderie.
+Lancer depuis l'écran tactile la broderie. Adapter la taille de la broderie si nécessaire. Vous pouvez régler la vitesse de la brodeuse de 100 points par minute à 1.000 points par minute.
 
 ### 9. Si problème
 Vérifier enfilage
