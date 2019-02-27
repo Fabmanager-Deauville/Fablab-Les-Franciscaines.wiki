@@ -19,7 +19,7 @@ Avec les outils d'édition, adapter l'image à la taille de l'objet. On peut cha
 ### 1. Allumer la machine
 Appuyer sur l'interrupteur de la machine pour la mettre en tension
 
-### **!À PARTIR DE CETTE ÉTAPE LA MACHINE EST EN CHAUFFE ET DONC À SURVEILLER DE MANIÈRE CONTINUE POUR DES QUESTIONS DU SÉCURITÉ !**
+### **!À PARTIR DE CETTE ÉTAPE LA MACHINE EST EN CHAUFFE ET DONC À SURVEILLER DE MANIÈRE CONTINUE POUR DES QUESTIONS DE SÉCURITÉ !**
 
 ### 2. Programmer la machine
 *OK* permet d'accéder aux paramètres.
