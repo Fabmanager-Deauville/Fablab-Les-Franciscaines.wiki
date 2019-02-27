@@ -16,7 +16,8 @@ En suivant les instructions de la machine dans la partie aide : "?" insérer vot
 Mettre le bras adapté à votre cadre de broderie. Deux tailles sont disponibles : petit et grand. Le cadre doit se clipser sans forcer. **Penser à visser le bras**.
 
 ### 6. Mettre stabilisateur et tissu dans le cadre de broderie
-Choisir le stabilisateur adapté à votre tissu. Poser votre tissu et le stabilisateur sur le cadre de broderie démonté. Avec la seconde partie du cadre, tendre l'ensemble. Serrer à peine le cadre de broderie **SANS FORCER** pour maintenir les pièces.
+Choisir le stabilisateur adapté à votre tissu. Poser votre tissu et le stabilisateur sur le cadre de broderie démonté.   Avec la seconde partie du cadre, tendre l'ensemble. Serrer à peine le cadre de broderie **SANS FORCER** pour maintenir les pièces.  
+Votre tissu doit se retrouver sur la partie basse du cadre de broderie (contre le bras de la machine)
 
 ### 7. Poser le cadre dans la machine
 Poser le cadre dans le bras de la machine en vérifiant que tout est bien clipsé.
