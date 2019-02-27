@@ -1,7 +1,7 @@
 ## Comment utiliser le lieu ?
 
 ### Je veux utiliser les machines
-Pour utiliser les machines il faut que vous soyez formés à celles-ci.
+Pour utiliser les machines **il faut que vous soyez formés** à celles-ci.
 Pour cela, il y a des formations proposées toutes les semaines, le mercredi et samedi à partir de 12 ans accompagné.
 Deux machines sont proposées par semaines. Pour retrouvé le programme détaillé, rendez-vous sur le site [indeauville.fr](https://www.indeauville.fr/evenement-agenda#search_api_views_fulltext=micro-folie&search_api_date_between%5Bdate_texte%5D%5Bstart_date%5D=27/02/2019+-+27/02/2020)
 À l'issu vous pouvez réserver des créneaux d'utilisation des machines le mercredi de 16h30 à 17h30 et le samedi et dimanche après-midi de 14h30 à 17h30.
