@@ -1,6 +1,6 @@
 # Mise en place de la machine
 
-### 1. Démarre la machine
+### 1. Démarrer la machine
 Allumer la machine grâce au bouton situé sur son côté droit.
 
 ### 2. Mise en place du vinyle/papier
