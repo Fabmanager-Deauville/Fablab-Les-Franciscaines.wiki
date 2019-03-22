@@ -11,5 +11,5 @@ Sur le wiki du FabLab, vous trouverez un certains nombre de pages pour vous aide
 * [**Imprimante à sublimation** - SG800](https://github.com/Fabmanager-Deauville/FabLab-Deauville/wiki/Imprimante-%C3%A0-sublimation---SG800)
 ## L'aide pour l'électronique
 * [**Arduino**](https://github.com/Fabmanager-Deauville/FabLab-Deauville/wiki/Arduino)
-* [**Raspberry Pi**]()
+* [**Raspberry Pi**](https://github.com/Fabmanager-Deauville/FabLab-Deauville/wiki/Raspberry-Pi)
 ## [Les logiciels et sites référents](https://github.com/Fabmanager-Deauville/FabLab-Deauville/wiki/R%C3%A9f%C3%A9rence-logiciels-et-sites)
