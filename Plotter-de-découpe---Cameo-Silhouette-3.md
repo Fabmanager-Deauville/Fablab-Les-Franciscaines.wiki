@@ -12,3 +12,17 @@ Allumer la machine grâce au bouton situé sur son côté droit.
 
 
 # Mise en place logiciel
+
+### 1. Démarrer le logiciel
+Ouvrir **silhouette studio**
+
+### 2. Paramétrer le format de page
+Dans les onglets situés à droite, choisir l'onglet page.
+Dans cet onglet, définir les dimensions de la page (et du support 12"x12" plastique pour une découpe de papier).
+
+### 3. Placer son fichier
+Récupérer son fichier, préalablement enregistré en **.dxf** et l'ouvrir dans le logiciel silhouette en le dimensionnant à l'échelle souhaitée.
+
+### 4. Lancer un test
+Dans l'onglet "Envoyer", paramétrer son matériau.
+Lancer un test en cliquant sur le bouton "test"
