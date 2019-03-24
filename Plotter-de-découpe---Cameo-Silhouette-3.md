@@ -41,3 +41,8 @@ Si la découpe n'est pas bonne, changer les paramètres dans **"Outil 1"**
 * **Force** de la lame
 * Nombre de **Passages** sur le trait de coupe
 * Prolongement des découpes pour couper les angles
+
+Une fois le bon paramétrage trouvé, enregistrer celui-ci en cliquant sur **"..."**.
+Appuyer sur **"+"** pour ajouter un nouveau matériau et le nommé puis **"Enregistrer"** (bouton bleu en bas à droite en face de "remove action"
+
+### 4. Lancer la découpe
