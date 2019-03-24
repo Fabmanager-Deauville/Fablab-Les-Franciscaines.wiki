@@ -46,3 +46,4 @@ Une fois le bon paramétrage trouvé, enregistrer celui-ci en cliquant sur **"..
 Appuyer sur **"+"** pour ajouter un nouveau matériau et le nommé puis **"Enregistrer"** (bouton bleu en bas à droite en face de "remove action"
 
 ### 4. Lancer la découpe
+Cliquer sur **"envoyer"** pour lancer la découpe complète.
