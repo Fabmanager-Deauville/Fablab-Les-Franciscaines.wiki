@@ -18,7 +18,8 @@ Ouvrir **silhouette studio**
 
 ### 2. Paramétrer le format de page
 Dans les onglets situés à droite, choisir l'onglet **"Ouvrir l'écran Outils page"**.
-Dans cet onglet, définir les dimensions de la page (et du support 12"x12" plastique pour une découpe de papier).
+Dans cet onglet, dans la partie **"Taille de la page"**, définir les dimensions de la page (largeur/hauteur).
+Penser à définir la taille du tapis de coupe (12 x 12 pouces) dans **"Tapis de coupe"** si le matériau doit être traversé par la lame (exemple : papier).
 
 ### 3. Placer son fichier
 Récupérer son fichier, préalablement enregistré en **.dxf** et l'ouvrir dans le logiciel silhouette en le dimensionnant à l'échelle souhaitée.
