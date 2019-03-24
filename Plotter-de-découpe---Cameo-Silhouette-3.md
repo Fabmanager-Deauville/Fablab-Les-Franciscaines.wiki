@@ -25,5 +25,13 @@ Penser à définir la taille du tapis de coupe (12 x 12 pouces) dans **"Tapis de
 Récupérer son fichier, préalablement enregistré en **.dxf** et l'ouvrir dans le logiciel silhouette en le dimensionnant à l'échelle souhaitée.
 
 ### 4. Lancer un test
-Dans l'onglet "Envoyer", paramétrer son matériau.
-Lancer un test en cliquant sur le bouton "test"
+Dans l'onglet **"Envoyer"**, paramétrer son matériau.
+Dans la fenêtre **"Outil 1"**, sélectionner le matériau utilisé ou se rapprochant de celui utilisé.
+Lancer un test en cliquant sur le bouton **"TEST"**
+Une fois le test effectué, vérifier que le matériau est bien découpé et que le tapis n'est pas découpé mais à peine marqué.
+Si la découpe n'est pas bonne, changer les paramètres dans **"Outil 1"**
+* La **hauteur de la lame**
+* **Vitesse** de découpe
+* **Force** de la lame
+* Nombre de **Passages** sur le trait de coupe
+* Prolongement des découpes pour couper les angles
