@@ -18,7 +18,9 @@ Ouvrir **silhouette studio**
 
 ### 2. Paramétrer le format de page
 Dans les onglets situés à droite, choisir l'onglet **"Ouvrir l'écran Outils page"**.
+
 Dans cet onglet, dans la partie **"Taille de la page"**, définir les dimensions de la page (largeur/hauteur).
+
 Penser à définir la taille du tapis de coupe (12 x 12 pouces) dans **"Tapis de coupe"** si le matériau doit être traversé par la lame (exemple : papier).
 
 ### 3. Placer son fichier
@@ -26,9 +28,13 @@ Récupérer son fichier, préalablement enregistré en **.dxf** et l'ouvrir dans
 
 ### 4. Lancer un test
 Dans l'onglet **"Envoyer"**, paramétrer son matériau.
+
 Dans la fenêtre **"Outil 1"**, sélectionner le matériau utilisé ou se rapprochant de celui utilisé.
+
 Lancer un test en cliquant sur le bouton **"TEST"**
+
 Une fois le test effectué, vérifier que le matériau est bien découpé et que le tapis n'est pas découpé mais à peine marqué.
+
 Si la découpe n'est pas bonne, changer les paramètres dans **"Outil 1"**
 * La **hauteur de la lame**
 * **Vitesse** de découpe
