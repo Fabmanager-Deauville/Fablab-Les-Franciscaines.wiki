@@ -36,16 +36,16 @@ Logiciel de **modélisation 3D, par simulation de sculpture** en terre numériqu
 # Logiciels de pilotage
 
 ### [Cura](https://ultimaker.com/en/products/ultimaker-cura-software)
-Logiciel de pilotage gratuit des imprimantes 3D Ultimaker.
+Logiciel de pilotage gratuit et *open-source* des imprimantes 3D Ultimaker (et autres).
 
 ### [Fil chaud 2D](https://cncfab.renaudiltis.com/telechargements.html)
-Logiciel de pilotage de la minicut 2D+
+Logiciel de pilotage de la **minicut 2D+**.
 
 ### [Repetier-Host](https://www.repetier.com/download-now/)
-Logiciel de pilotage de la micro delta reprap.
+Logiciel de pilotage gratuit et *open-source* de la **micro delta reprap**.
 
 ### [Silhouette Studio](http://silhouettefr.fr/silhouette_studio.html)
-Logiciel de contrôle de la Cameo Silhouette
+Logiciel de contrôle de la Cameo Silhouette.
 
 ### [PE Design](http://silhouettefr.fr/silhouette_studio.html)
-Logiciel de conversion de vos fichiers images en parcours de broderie.
+Logiciel de conversion de vos fichiers images en **parcours de broderie**.
