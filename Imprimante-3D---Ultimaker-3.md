@@ -1,3 +1,5 @@
+![Imprimante 3D Ultimaker 3 Extended](https://cdn03.plentymarkets.com/ioseuwg7moqp/item/images/22142/full/1.png)
+
 # Mise en place de la machine
 
 ### 1. Vérifier le plateau
