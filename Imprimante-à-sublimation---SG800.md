@@ -1,3 +1,5 @@
+![Imprimante à sublimation SG800](https://www.frezalsublimation.fr/informations%20produits/MACHINES/SAWGRASS/SG800/SG800/SG800__IMG__LD__SG800__1__1.jpg)
+
 # Mise en place du logiciel
 
 ### 1. Ouvrir Creative studio
