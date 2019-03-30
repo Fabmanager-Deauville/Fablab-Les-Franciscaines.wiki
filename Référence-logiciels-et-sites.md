@@ -36,6 +36,9 @@ Logiciel de **modélisation 3D**, orienté sur le cinéma d'animation.
 ### [Sculptris](http://pixologic.com/sculptris/)
 Logiciel de **modélisation 3D, par simulation de sculpture** en terre numérique.
 
+### [Meshmixer](http://www.meshmixer.com/)
+Logiciel multifonction pour les modèles 3D. Permet l'édition rapide de modèles (coupe de modèles trop grands, création de supports *arbres*...)
+
 # Logiciels de pilotage
 
 ### [Cura](https://ultimaker.com/en/products/ultimaker-cura-software)
