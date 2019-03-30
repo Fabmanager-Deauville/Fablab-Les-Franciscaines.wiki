@@ -1,3 +1,5 @@
+![Plotter de découpe Cameo Silhouette 3](http://www.hobbycraft.co.uk/supplyimages/634349_1000_1_800.jpg)
+
 # Mise en place de la machine
 
 ### 1. Démarrer la machine
