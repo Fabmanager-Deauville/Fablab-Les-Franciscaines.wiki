@@ -1,37 +1,37 @@
 # Sites ressources
 ### [Thingiverse](https://www.thingiverse.com)
-Ensemble de fichiers pour l'impression 3D.
+Ensemble de fichiers pour **l'impression 3D**.
 
 ### [My mini factory](https://www.myminifactory.com/fr/)
-Ensemble de fichiers pour l'impression 3D.
+Ensemble de fichiers pour **l'impression 3D**.
 
 ### [Instructables](https://www.instructables.com)
-Une grand bibliothèque de projets à refaire soi-même. Des projets qui vont de la cuisine, au bricolage en passant par l'électronique. 
+Une grand bibliothèque de **projets à refaire soi-même**. Des projets qui vont de la cuisine, au bricolage en passant par l'électronique. 
 
 ### [The noun project](https://thenounproject.com/)
-Bibliothèque d'images vectorielles.
+Bibliothèque d'**images vectorielles**.
 
 # Logiciels de conception
 ### [Inkscape](https://inkscape.org/fr/)
-Logiciel de modélisation 2D libre sous licence [GNU](https://fr.wikipedia.org/wiki/Licence_publique_g%C3%A9n%C3%A9rale_GNU).
+Logiciel de **modélisation 2D vectorielle** libre sous licence [GNU](https://fr.wikipedia.org/wiki/Licence_publique_g%C3%A9n%C3%A9rale_GNU).
 
 ### [Onshape](https://www.onshape.com/)
-Logiciel de modélisation 3D paramétrique sur navigateur. Il offre la possibilité de modéliser à plusieurs en même temps.
+Logiciel de **modélisation 3D paramétrique** sur navigateur. Il offre la possibilité de modéliser à plusieurs en même temps.
 
 ### [Tinkercad](https://www.tinkercad.com/)
-Logiciel de modélisation 3D paramétrique, orienté pour les enfants/débutants.
+Logiciel de **modélisation 3D paramétrique**, orienté pour les **enfants/débutants**.
 
 ### [Openscad](http://www.openscad.org/)
-Logiciel de modélisation 3D paramétrique à base de code.
+Logiciel de **modélisation 3D paramétrique** à base de code.
 
 ### [Blender](https://www.blender.org/)
-Logiciel de modélisation 3D, orienté sur le cinéma d'animation.
+Logiciel de **modélisation 3D**, orienté sur le cinéma d'animation.
 
 ### [Slicer Fusion 360](https://apps.autodesk.com/FUSION/en/Detail/Index?id=8699194120463301363&os=Win64&appLang=en)
-Trancheur de fichiers en 3D pour une découpe en 2D (découpe laser, minicut 2d+...)
+**Trancheur de fichiers en 3D** pour une découpe en 2D (découpe laser, minicut 2d+...)
 
 ### [Sculptris](http://pixologic.com/sculptris/)
-Logiciel de modélisation 3D, par simulation de sculpture en terre numérique.
+Logiciel de **modélisation 3D, par simulation de sculpture** en terre numérique.
 
 # Logiciels de pilotage
 
