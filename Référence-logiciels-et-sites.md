@@ -46,3 +46,6 @@ Logiciel de pilotage de la micro delta reprap.
 
 ### [Silhouette Studio](http://silhouettefr.fr/silhouette_studio.html)
 Logiciel de contrôle de la Cameo Silhouette
+
+### [PE Design](http://silhouettefr.fr/silhouette_studio.html)
+Logiciel de conversion de vos fichiers images en parcours de broderie.
