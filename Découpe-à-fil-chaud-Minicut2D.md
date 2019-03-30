@@ -6,13 +6,14 @@ Poser la plaque dans l'axe de la machine, bien maintenue. Si nécessaire, se ser
 
 # Mise en place du logiciel
 
-### 1. Récupérer fichier
-Récupérer un fichier au format **.dxf**
-**Penser à joindre toutes les parties du fichier.** 
-Éviter les objets dissociés, la machine ne **coupe qu'en un trait continu**. Il faut prévoir en avance l'agencement des différentes parties afin d'optimiser la découpe.
+### 1. Créer son fichier (inkscape)
+Dans le logiciel Inkscape, créer son fichier aux bonnes dimensions. Faire attention que les objets préconfigurés (cercles, carrés, étoiles...) et la typographie soient bien convertis en chemins. Si ce n'est pas le cas aller dans **chemin>objet en chemin**.
 
-### 2. Enregistrer fichier
-Enregistrer le fichier dans le dossier *"Mes découpes"* afin de le rouvrir dans le logiciel de la machine.
+Si vous plusieurs pièces sont à découper, penser à faire des liaisons entre chaque parties à l'aide de rectangles. Éviter les objets dissociés, la machine ne **coupe qu'en un trait continu**. Il faut prévoir en avance l'agencement des différentes parties afin d'optimiser la découpe. Pour cela, tracer un rectangle à cheval sur les pièces à découper. Une fois ce rectangle fait, sélectionner celui-ci et les deux formes à joindre puis appuyer sur **CTRL** + **+**.
+
+### 2. Exporter son fichier en DXF
+Une fois le fichier terminé, enregistrer ce dernier en **.dxf**. Pour cela, aller dans *enregistrer sous* sélectionner le *type* **"Table traçante ou coupante(.dxf)"**. 
+Une fenêtre s'affiche **"Table traçante/coupante"**. Sélectionner en unité de base **"pt"** afin de conserver les proportions dans le logiciel *Filchaud2d*.
 
 ### 3. Ouvrir le logiciel
 Ouvrir le logiciel *Fil chaud 2d*
