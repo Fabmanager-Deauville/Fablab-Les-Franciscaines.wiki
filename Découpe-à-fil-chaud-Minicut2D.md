@@ -1,3 +1,4 @@
+![Découpe à fil chaud minicut 2d+](https://cncfab.renaudiltis.com/pictures-produits/minicut2d4.jpg)
 # Mise en place de la machine
 
 ### 1. Mise en place du brut
