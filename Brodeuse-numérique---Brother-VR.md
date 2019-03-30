@@ -1,3 +1,4 @@
+![Brodeuse numérique Brother VR](https://www.annika.fr/media/catalog/product/cache/3/image/1000x1000/9df78eab33525d08d6e5fb8d27136e95/b/r/brother-vr.jpg)
 # Mise en place de la machine
 
 ### 1. Huilage de la machine
