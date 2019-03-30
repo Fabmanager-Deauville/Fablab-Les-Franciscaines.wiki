@@ -7,5 +7,8 @@
 ### [**Plotter de découpe** - Cameo Silhouette 3](https://github.com/Fabmanager-Deauville/FabLab-Deauville/wiki/Plotter-de-d%C3%A9coupe---Cameo-Silhouette-3)
 ### [**Découpe à fil chaud** - Minicut2D+](https://github.com/Fabmanager-Deauville/FabLab-Deauville/wiki/D%C3%A9coupe-%C3%A0-fil-chaud-Minicut2D)
 ### [**Imprimante à sublimation** - SG800](https://github.com/Fabmanager-Deauville/FabLab-Deauville/wiki/Imprimante-%C3%A0-sublimation---SG800)
+# L'aide pour l'électronique
+### [**Arduino**](https://github.com/Fabmanager-Deauville/FabLab-Deauville/wiki/Arduino)
+### [**Raspberry Pi**](https://github.com/Fabmanager-Deauville/FabLab-Deauville/wiki/Raspberry-Pi)
 # Les logiciels et sites référents
 ### [Les logiciels et sites référents](https://github.com/Fabmanager-Deauville/FabLab-Deauville/wiki/R%C3%A9f%C3%A9rence-logiciels-et-sites)
