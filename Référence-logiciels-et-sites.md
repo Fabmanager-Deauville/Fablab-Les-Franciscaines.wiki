@@ -37,7 +37,7 @@ Logiciel de **modélisation 3D**, orienté sur le cinéma d'animation.
 Logiciel de **modélisation 3D, par simulation de sculpture** en terre numérique.
 
 ### [Meshmixer](http://www.meshmixer.com/)
-Logiciel multifonction pour les modèles 3D. Permet l'édition rapide de modèles (coupe de modèles trop grands, création de supports *arbres*...)
+Logiciel multifonction pour mixer les modèles 3D. Permet l'édition rapide de modèles (coupe de modèles trop grands, création de supports *arbres* sur-mesure...)
 
 # Logiciels de pilotage
 
