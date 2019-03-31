@@ -3,6 +3,7 @@
 
 ### 1. Mise en place du brut
 Récupérer une plaque de polystyrène aux bonne dimensions : **h**340x**l**345mm(la largeur peut être supérieure à 345)
+
 Poser la plaque dans l'axe de la machine, bien maintenue. Si nécessaire, se servir des cales imprimées en 3D.
 
 # Mise en place du logiciel
@@ -28,6 +29,9 @@ Une fois le tracé affiché dans la fenêtre du dessus, double cliquer sur celui
 
 ### 6. Ajuster tracé
 Avec les outils situés à gauche, redimensionner, orienter, positionner le tracé.
+
+Si les cales en plastiques sont utilisées pour maintenir les plaques de polystyrène, penser à réajuster le dessin afin que le fil ne passe pas sur les cales.
+
 
 ### 7. Choisir le point d'entrée
 Avec l'outil *"Modifier le point d'entrée"*, choisir le point d'entrée dans la matière. Privilégier le dessus de votre tracé afin de pouvoir vérifier au plus vite le bon positionnement dans la hauteur de votre découpe.
