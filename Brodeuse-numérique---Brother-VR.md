@@ -28,6 +28,7 @@ Lancer depuis l'écran tactile la broderie. Adapter la taille de la broderie si 
 
 ### 9. Si problème
 Vérifier enfilage
+
 Vérifier Tension
 
 # Préparation du fichier
