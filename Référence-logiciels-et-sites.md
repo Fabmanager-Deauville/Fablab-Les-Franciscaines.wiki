@@ -39,6 +39,9 @@ Logiciel de **modélisation 3D, par simulation de sculpture** en terre numériqu
 ### [Meshmixer](http://www.meshmixer.com/)
 Logiciel multifonction pour mixer les modèles 3D. Permet l'édition rapide de modèles (coupe de modèles trop grands, création de supports *arbres* sur-mesure...)
 
+### [Stipplegen](https://github.com/evil-mad/stipplegen/releases/tag/v2.31)
+Conversion d'une image matricielle en remplissage par lignes. Permet de générer un fichier pour un *drawbot*.
+
 # Logiciels de pilotage
 
 ### [Cura](https://ultimaker.com/en/products/ultimaker-cura-software)
