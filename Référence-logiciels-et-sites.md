@@ -58,3 +58,7 @@ Logiciel de contrôle de la Cameo Silhouette.
 
 ### [PE Design](http://silhouettefr.fr/silhouette_studio.html)
 Logiciel de conversion de vos fichiers images en **parcours de broderie**.
+
+# Logiciels annexes
+### [Screen Mirror](http://www.screenmirrorapp.com/)
+Logiciel qui permet de stream un écran de tablette vers un écran d'ordinateur.
