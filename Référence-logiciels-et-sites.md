@@ -62,3 +62,9 @@ Logiciel de conversion de vos fichiers images en **parcours de broderie**.
 # Logiciels annexes
 ### [Screen Mirror](http://www.screenmirrorapp.com/)
 Logiciel qui permet de **stream** un écran de tablette vers un écran d'ordinateur.
+
+### [Action Bound](https://en.actionbound.com/)
+Un logiciel qui permet de créer des chasses aux trésors interactives (fonctionnant sur smartphones). Possibilité d'utiliser le GPS, le lecteur de QR Code, la boussole....
+
+### [App inventor](http://appinventor.mit.edu/explore/)
+Logiciel en ligne permettant de développer facilement des applications android via une interface en programmation visuelle **(! Appartient à Google !)**
