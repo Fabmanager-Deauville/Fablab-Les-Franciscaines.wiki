@@ -11,6 +11,9 @@ Une grand bibliothèque de **projets à refaire soi-même**. Des projets qui von
 ### [The noun project](https://thenounproject.com/)
 Bibliothèque d'**images vectorielles**.
 
+### [FreePik](https://fr.freepik.com)
+Banque d'**images matricielles** et **vectorielles**.
+
 ### [Cults](https://cults3d.com/)
 Ensemble de fichiers pour **l'impression 3D**.
 
