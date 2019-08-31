@@ -75,5 +75,11 @@ Logiciel en ligne permettant de développer facilement des applications android 
 ### [Thunkable](https://thunkable.com/#/)
 Logiciel en ligne permettant de développer facilement des applications android et IOS grâce à de la programmation visuelle.
 
+### [Kodular](https://www.kodular.io/)
+Logiciel en ligne permettant de développer facilement des applications android grâce à de la programmation visuelle. Logiciel complet avec de nombreuses options.
+
 ### [Knit design studio](http://savannahwinds.weebly.com/knit-design-studio.html)
 Logiciel pour dessiner ses motifs pour le tricot
+
+### [Meshroom](https://alicevision.org/#meshroom)
+Logiciel de scan 3D par photogrammétrie.
