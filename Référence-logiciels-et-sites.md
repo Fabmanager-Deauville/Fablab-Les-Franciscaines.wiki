@@ -17,6 +17,9 @@ Banque d'**images matricielles** et **vectorielles**.
 ### [Cults](https://cults3d.com/)
 Ensemble de fichiers pour **l'impression 3D**.
 
+### [Creative Park](https://creativepark.canon/fr/categories/CAT-ST01-0071/top.html)
+Ensemble de fichiers pour réaliser des **papercrafts**.
+
 # Logiciels de conception
 ### [Inkscape](https://inkscape.org/fr/)
 Logiciel de **modélisation 2D vectorielle** libre sous licence [GNU](https://fr.wikipedia.org/wiki/Licence_publique_g%C3%A9n%C3%A9rale_GNU).
