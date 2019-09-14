@@ -48,6 +48,9 @@ Logiciel multifonction pour mixer les modèles 3D. Permet l'édition rapide de m
 ### [Stipplegen](https://github.com/evil-mad/stipplegen/releases/tag/v2.31)
 Conversion d'une image matricielle en remplissage par lignes. Permet de générer un fichier pour un *drawbot*.
 
+### [MOI3D](http://moi3d.com/)
+Logiciel de modélisation **payant**.
+
 # Logiciels de pilotage
 
 ### [Cura](https://ultimaker.com/en/products/ultimaker-cura-software)
