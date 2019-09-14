@@ -86,3 +86,6 @@ Logiciel pour dessiner ses motifs pour le tricot
 
 ### [Meshroom](https://alicevision.org/#meshroom)
 Logiciel de scan 3D par photogrammétrie.
+
+### [Twin Motion](https://www.unrealengine.com/en-US/twinmotion)
+Logiciel gratuit **(jusqu'à novembre)** de rendu 3D avec simulations poussées.
