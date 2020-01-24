@@ -63,6 +63,10 @@ Logiciel de **modélisation 2D vectorielle** libre sous licence [GNU](https://fr
 ### [Stipplegen](https://github.com/evil-mad/stipplegen/releases/tag/v2.31)
 Conversion d'une image matricielle en remplissage par lignes. Permet de générer un fichier pour un *drawbot*.
 
+### Son
+
+### [Sonic Pi](https://sonic-pi.net/)
+Logiciel gratuit de création musicale basé sur le code. Il peut être interfacé avec Arduino via l'utilisation des logiciels *loop MIDI* et *Hairless MIDI serial*.
 
 # Logiciels de pilotage
 
@@ -105,6 +109,3 @@ Logiciel de scan 3D par photogrammétrie.
 
 ### [Twin Motion](https://www.unrealengine.com/en-US/twinmotion)
 Logiciel gratuit **(jusqu'à novembre)** de rendu 3D avec simulations poussées.
-
-### [Sonic Pi](https://sonic-pi.net/)
-Logiciel gratuit de création musicale basé sur le code. Il peut être interfacé avec Arduino via l'utilisation des logiciels *loop MIDI* et *Hairless MIDI serial*.
