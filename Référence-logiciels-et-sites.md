@@ -95,7 +95,7 @@ Logiciel en ligne permettant de développer facilement des applications android 
 Logiciel en ligne permettant de développer facilement des applications android et IOS grâce à de la programmation visuelle.
 
 ### [Kodular](https://www.kodular.io/)
-Logiciel en ligne permettant de développer facilement des applications android grâce à de la programmation visuelle. Logiciel complet avec de nombreuses options.
+Logiciel en ligne permettant de développer facilement des applications android grâce à de la programmation visuelle. Logiciel complet avec de nombreuses options et notamment en terme de graphisme.
 
 ### [Knit design studio](http://savannahwinds.weebly.com/knit-design-studio.html)
 Logiciel pour dessiner ses motifs pour le tricot
