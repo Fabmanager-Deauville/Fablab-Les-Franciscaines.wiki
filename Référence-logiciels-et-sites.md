@@ -92,3 +92,6 @@ Logiciel de scan 3D par photogrammétrie.
 
 ### [Twin Motion](https://www.unrealengine.com/en-US/twinmotion)
 Logiciel gratuit **(jusqu'à novembre)** de rendu 3D avec simulations poussées.
+
+### [Sonic Pi](https://sonic-pi.net/)
+Logiciel gratuit de création musicale basé sur le code. Il peut être interfacé avec Arduino via l'utilisation des logiciels *loop MIDI* et *Hairless MIDI serial*.
