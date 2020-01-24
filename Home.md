@@ -1,5 +1,5 @@
 # Bienvenue au fablab de Deauville !
-Sur le wiki du FabLab, vous trouverez un certains nombre de pages pour vous aider à naviguer dans le fablab. Que ce soit les conditions d'accès, des aides pour les étapes de manipulation des machines, les logiciels et sites référents ou la charte des Fablabs
+Sur le wiki du FabLab, vous trouverez un certains nombre de pages pour vous aider à naviguer dans le Fablab. Que ce soit les conditions d'accès, des aides pour les étapes de manipulation des machines, les logiciels et sites référents ou la charte des Fablabs
 
 ## [La charte du FabLab](https://github.com/Fabmanager-Deauville/FabLab-Deauville/wiki/Charte-Fablab)
 ## [Participer au Fablab](https://github.com/Fabmanager-Deauville/FabLab-Deauville/wiki/Participer-au-fablab)
