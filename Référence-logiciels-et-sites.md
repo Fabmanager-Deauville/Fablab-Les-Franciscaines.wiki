@@ -29,7 +29,7 @@ Banque d'**images matricielles** et **vectorielles**.
 Ensemble de fichiers pour réaliser des **papercrafts**.
 
 # Logiciels de conception
-###3D
+### 3D
 
 ### [Onshape](https://www.onshape.com/)
 Logiciel de **modélisation 3D paramétrique** sur navigateur. Il offre la possibilité de modéliser à plusieurs en même temps.
@@ -55,7 +55,7 @@ Logiciel multifonction pour mixer les modèles 3D. Permet l'édition rapide de m
 ### [MOI3D](http://moi3d.com/)
 Logiciel de modélisation **payant**.
 
-###2D
+### 2D
 
 ### [Inkscape](https://inkscape.org/fr/)
 Logiciel de **modélisation 2D vectorielle** libre sous licence [GNU](https://fr.wikipedia.org/wiki/Licence_publique_g%C3%A9n%C3%A9rale_GNU).
