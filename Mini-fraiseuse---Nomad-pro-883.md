@@ -20,8 +20,9 @@ Dans l'onglet paramètres changer les données :
 
 Puis cliquer sur *Ok*
 
-### 3. Importer/créer le fichier
-
+### 3. Importer le fichier
+Se rendre dans la section *Import* et cliquer sur *Import External File*.
+Parcourir les fichiers et récupérer son fichier au format **svg** ou **dxf**
 
 # Mise en place logiciel - Carbide Motion
 
