@@ -26,6 +26,8 @@ Parcourir les fichiers et récupérer son fichier au format **svg** ou **dxf**
 ### 3*bis*. Créer le fichier
 À l'aide des outils du logiciel, dessiner la pièce à découper.
 
+# Réglage logiciel - Carbide Create
+
 ### 1. Ouvrir Carbide Motion
 Lancer le logiciel Carbide Motion
 
