@@ -33,7 +33,7 @@ Parcourir les fichiers et récupérer son fichier au format **svg** ou **dxf**
 
 # Mise en place de la machine
 
-** !Éteignez la machine! **
+** ! Éteignez la machine ! **
 
 ### 1. Fixation du porte outil
 Choisir la fraise selon l'information rentrée dans *Carbide Create*.
