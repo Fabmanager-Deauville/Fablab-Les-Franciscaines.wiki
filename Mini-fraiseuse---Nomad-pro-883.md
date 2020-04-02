@@ -23,11 +23,11 @@ Dans l'onglet paramètres changer les données :
 
 Puis cliquer sur *Ok*
 
-### 3. Importer le fichier
+### 4. Importer le fichier
 Se rendre dans la section *Import* et cliquer sur *Import External File*.
 Parcourir les fichiers et récupérer son fichier au format **svg** ou **dxf**
 
-### 3*bis*. Créer le fichier
+### 4*bis*. Créer le fichier
 À l'aide des outils du logiciel, dessiner la pièce à découper.
 
 # Mise en place logiciel - Carbide Create
