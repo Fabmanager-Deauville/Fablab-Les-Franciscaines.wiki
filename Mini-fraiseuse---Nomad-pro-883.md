@@ -44,6 +44,9 @@ Appuyez sur *connect to cutter* et attendre que la machine soit connectée
 
 ### 1. Fixation du porte outil
 Choisir la fraise selon l'information rentrée dans *Carbide Create*.
+
 Installé la fraise dans le collet.
+
 Visser l'ensemble sur le porte outil de la fraiseuse.
+
 Veillez à laisser dépasser au maximum 5cm de la fraise. Le porte outil ne doit tenir la fraise que par sa partie "lisse" (les dents de la fraise ne doivent pas être prises dedans au risque de les abîmer)
