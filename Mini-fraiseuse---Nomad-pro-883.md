@@ -33,12 +33,12 @@ Parcourir les fichiers et récupérer son fichier au format **svg** ou **dxf**
 
 # Mise en place de la machine
 
-** ! Éteignez la machine ! **
+** !!Éteignez la machine!! **
 
 ### 1. Fixation du porte outil
 Choisir la fraise selon l'information rentrée dans *Carbide Create*.
 
-** !Fermer le couvercle de la machine à partir de maintenant! **
+** !!Fermer le couvercle de la machine à partir de maintenant!! **
 
 Installé la fraise dans le collet.
 
