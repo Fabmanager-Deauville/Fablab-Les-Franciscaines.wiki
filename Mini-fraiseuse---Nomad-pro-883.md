@@ -4,7 +4,6 @@
 
 # Mise en place fichier - Carbide Create
 
-
 ### 1. Récupér la matière première
 Récupérer une pièce de matière correspondant au besoin du projet.
 Identifier les dimensions de la pièce (lxLxH)
