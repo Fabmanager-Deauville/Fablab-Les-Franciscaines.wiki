@@ -17,6 +17,7 @@ Dans l'onglet paramètres changer les données :
 * (Z) = Hauteur de la pièce
 * Material = Matière de la pièce
 * Units = mm
+
 Puis cliquer sur *Ok*
 
 # Mise en place logiciel - Carbide Motion
