@@ -1,6 +1,6 @@
 ![Mini fraiseuse Nomad pro 883](https://www.micromark.com/Web%20Store%20Images/87334_R-1.jpg)
 
-**!!Tout au long de l'utilisation de la machine s'équiper de lunettes de protections et garder le capot plastique fermé dés lors que la machine est en marche!!**
+**!!Tout au long de l'utilisation de la machine, s'équiper de lunettes de protections et garder le capot plastique fermé dés lors que la machine est en marche!!**
 
 # Mise en place fichier - Carbide Create
 
