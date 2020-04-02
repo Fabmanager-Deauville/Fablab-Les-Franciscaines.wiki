@@ -20,6 +20,9 @@ Dans l'onglet paramètres changer les données :
 
 Puis cliquer sur *Ok*
 
+### 3. Importer/créer le fichier
+
+
 # Mise en place logiciel - Carbide Motion
 
 ### 1. Ouvrir Carbide Motion
