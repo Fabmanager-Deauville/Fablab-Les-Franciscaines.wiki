@@ -24,7 +24,8 @@ Puis cliquer sur *Ok*
 Se rendre dans la section *Import* et cliquer sur *Import External File*.
 Parcourir les fichiers et récupérer son fichier au format **svg** ou **dxf**
 
-# Mise en place logiciel - Carbide Motion
+### 3*bis*. Créer le fichier
+À l'aide des outils du logiciel, dessiner la pièce à découper.
 
 ### 1. Ouvrir Carbide Motion
 Lancer le logiciel Carbide Motion
