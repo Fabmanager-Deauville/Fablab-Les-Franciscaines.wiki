@@ -42,4 +42,4 @@ Appuyez sur *connect to cutter* et attendre que la machine soit connectée
 
 # Mise en place de la machine
 
-###Fixation du porte outil
+### 1. Fixation du porte outil
