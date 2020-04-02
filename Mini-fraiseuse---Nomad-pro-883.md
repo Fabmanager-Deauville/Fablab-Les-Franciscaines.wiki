@@ -4,9 +4,17 @@
 
 # Mise en place fichier - Carbide Create
 
-### 1. Paramétrer la matière
-Lancer le logiciel Carbide Motion
 
+### 1. Récupér la matière première
+Récupérer une pièce de matière correspondant au besoin du projet.
+Identifier les dimensions de la pièce (lxLxH)
+
+### 2. Paramétrer la matière
+Lancer le logiciel Carbide Motion.
+Dans l'onglet paramètres changer les données :
+* Width(X) = Largeur de la pièce
+* Height (Y) = Profondeur de la pièce
+* (Z) = Hauteur de la pièce
 
 # Mise en place logiciel - Carbide Motion
 
