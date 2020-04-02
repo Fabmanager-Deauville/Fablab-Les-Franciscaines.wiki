@@ -30,7 +30,7 @@ Parcourir les fichiers et récupérer son fichier au format **svg** ou **dxf**
 ### 4*bis*. Créer le fichier
 À l'aide des outils du logiciel, dessiner la pièce à découper.
 
-# Mise en place logiciel - Carbide Create
+# Mise en place logiciel - Carbide Motion
 
 ### 1. Ouvrir Carbide Motion
 Lancer le logiciel Carbide Motion
@@ -43,3 +43,7 @@ Appuyez sur *connect to cutter* et attendre que la machine soit connectée
 # Mise en place de la machine
 
 ### 1. Fixation du porte outil
+Choisir la fraise selon l'information rentrée dans *Carbide Create*.
+Installé la fraise dans le collet.
+Visser l'ensemble sur le porte outil de la fraiseuse.
+Veillez à laisser dépasser au maximum 5cm de la fraise. Le porte outil ne doit tenir la fraise que par sa partie "lisse" (les dents de la fraise ne doivent pas être prises dedans au risque de les abîmer)
