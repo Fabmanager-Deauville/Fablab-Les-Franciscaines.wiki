@@ -4,11 +4,15 @@
 
 # Mise en place fichier - Carbide Create
 
-### 1. Récupér la matière première
+### 1. Récupérer la matière première
 Récupérer une pièce de matière correspondant au besoin du projet.
 Identifier les dimensions de la pièce (lxLxH)
 
-### 2. Paramétrer la matière
+### 2. Placer la matière première
+Installer le brute sur la plateau de la machine en le fixant à ce dernier (pinces, scotch double-face).
+Veiller à ce que le brute soit bien fixé et plan au martyr.
+
+### 3. Paramétrer la matière
 Lancer le logiciel Carbide Motion.
 Dans l'onglet paramètres changer les données :
 * Width(X) = Largeur de la pièce
@@ -26,7 +30,7 @@ Parcourir les fichiers et récupérer son fichier au format **svg** ou **dxf**
 ### 3*bis*. Créer le fichier
 À l'aide des outils du logiciel, dessiner la pièce à découper.
 
-# Réglage logiciel - Carbide Create
+# Mise en place logiciel - Carbide Create
 
 ### 1. Ouvrir Carbide Motion
 Lancer le logiciel Carbide Motion
