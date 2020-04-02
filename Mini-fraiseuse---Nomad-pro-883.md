@@ -30,6 +30,8 @@ Parcourir les fichiers et récupérer son fichier au format **svg** ou **dxf**
 ### 4*bis*. Créer le fichier
 À l'aide des outils du logiciel, dessiner la pièce à découper.
 
+### 5. Exporter le fichier
+Exporter le fichier au format **.Gcode**
 
 # Mise en place de la machine
 
@@ -56,5 +58,11 @@ Lancer le logiciel Carbide Motion
 Appuyez sur *connect to cutter* et attendre que la machine soit connectée
 
 ### 3. Initialisation
-Cliquer sur *Initialise
+Cliquer sur *Initialise* et attendre que la machine est terminé son *homing*
+
+### 4. Importer son fichier
+Importer le fichier **.GCode** précédemment réalisé.
+
+### 5. Réglage du zéro
+Déplacez la fraise jusqu'au bord du brute.
 
