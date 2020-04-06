@@ -1,5 +1,4 @@
-# Bienvenue au Fablab des Franciscaines !
-Sur le wiki du Fablab, vous trouverez un certains nombre de pages pour vous aider à naviguer dans le Fablab. Que ce soit les conditions d'accès, des aides pour les étapes de manipulation des machines, les logiciels et sites référents ou la charte des Fablabs
+Fablab des Franciscaines
 
 ## [La charte du FabLab](https://github.com/Fabmanager-Deauville/FabLab-Deauville/wiki/Charte-Fablab)
 ## [Participer au Fablab](https://github.com/Fabmanager-Deauville/FabLab-Deauville/wiki/Participer-au-fablab)
