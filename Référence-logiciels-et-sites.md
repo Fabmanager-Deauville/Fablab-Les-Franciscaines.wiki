@@ -86,11 +86,11 @@ Logiciel de contrôle de la Cameo Silhouette.
 Logiciel de conversion de vos fichiers images en **parcours de broderie**.
 
 # Logiciels annexes
-## Stream
+### Stream
 ### [Screen Mirror](http://www.screenmirrorapp.com/)
 Logiciel qui permet de **stream** un écran de tablette vers un écran d'ordinateur.
 
-## Développement/Application
+### Développement/Application
 ### [Action Bound](https://en.actionbound.com/)
 Un logiciel qui permet de créer des chasses aux trésors interactives (fonctionnant sur smartphones). Possibilité d'utiliser le GPS, le lecteur de QR Code, la boussole....
 
@@ -103,17 +103,17 @@ Logiciel en ligne permettant de développer facilement des applications android 
 ### [Kodular](https://www.kodular.io/)
 Logiciel en ligne permettant de développer facilement des applications android grâce à de la programmation visuelle. Logiciel complet avec de nombreuses options et notamment en terme de graphisme.
 
-## Textile
+### Textile
 ### [Knit design studio](http://savannahwinds.weebly.com/knit-design-studio.html)
 Logiciel pour dessiner ses motifs pour le tricot
 
-## 3D
+### 3D
 ### [Meshroom](https://alicevision.org/#meshroom)
 Logiciel de scan 3D par photogrammétrie.
 
 ### [Twin Motion](https://www.unrealengine.com/en-US/twinmotion)
 Logiciel gratuit **(jusqu'à novembre)** de rendu 3D avec simulations poussées.
 
-## Jeux
-###[NandGame](https://nandgame.com/#)
+### Jeux
+### [NandGame](https://nandgame.com/#)
 Un jeu sur navigateur permettant de découvrir le système des protes logiques.
