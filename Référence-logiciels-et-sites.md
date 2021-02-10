@@ -90,7 +90,13 @@ Logiciel de conversion de vos fichiers images en **parcours de broderie**.
 ### [Screen Mirror](http://www.screenmirrorapp.com/)
 Logiciel qui permet de **stream** un écran de tablette vers un écran d'ordinateur.
 
-### Développement/Application
+### Développement
+### [Godot](https://godotengine.org/)
+Moteur de jeu vidéo open source et gratuit. Permet de créer à la fois des jeux en 2 dimensions et en 3 dimensions
+
+### [Tic80](https://tic80.com/)
+Moteur de jeu vidéo 8bits gratuit. Ce moteur de jeu vidéo complet permet à la fois de coder, de créer les sprites et la musique le tout dans les contraintes d'une console 8bits.
+
 ### [Action Bound](https://en.actionbound.com/)
 Un logiciel qui permet de créer des chasses aux trésors interactives (fonctionnant sur smartphones). Possibilité d'utiliser le GPS, le lecteur de QR Code, la boussole....
 
