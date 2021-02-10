@@ -120,6 +120,6 @@ Logiciel de scan 3D par photogrammétrie.
 ### [Twin Motion](https://www.unrealengine.com/en-US/twinmotion)
 Logiciel gratuit **(jusqu'à novembre)** de rendu 3D avec simulations poussées.
 
-### Jeux
+### Jeux/Éducation
 ### [NandGame](https://nandgame.com/#)
-Un jeu sur navigateur permettant de découvrir le système des protes logiques.
+Un jeu sur navigateur permettant de découvrir le système des portes logiques.
