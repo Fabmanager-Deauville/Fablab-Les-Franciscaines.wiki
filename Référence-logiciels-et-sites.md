@@ -63,6 +63,9 @@ Logiciel de **modélisation 2D vectorielle** libre sous licence [GNU](https://fr
 ### [Stipplegen](https://github.com/evil-mad/stipplegen/releases/tag/v2.31)
 Conversion d'une image matricielle en remplissage par lignes. Permet de générer un fichier pour un *drawbot*.
 
+### [Libresprite](https://github.com/LibreSprite/LibreSprite?source=)*
+Logiciel d'édition de sprites en pixel art.
+
 ### Son
 
 ### [Sonic Pi](https://sonic-pi.net/)
