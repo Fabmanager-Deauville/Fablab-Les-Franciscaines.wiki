@@ -55,6 +55,9 @@ Logiciel multifonction pour mixer les modèles 3D. Permet l'édition rapide de m
 ### [MOI3D](http://moi3d.com/)
 Logiciel de modélisation **payant**.
 
+### [Pico Cad](https://johanpeitz.itch.io/picocad)
+Logiciel de modélisation basse définition ou *Low Poly* permettant de créer des modèles 3D avec les contraintes d'une vieille machine.
+
 ### 2D
 
 ### [Inkscape](https://inkscape.org/fr/)
