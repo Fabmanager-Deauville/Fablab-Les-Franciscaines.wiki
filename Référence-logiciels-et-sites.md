@@ -32,6 +32,8 @@ Banque d'**images matricielles** et **vectorielles**.
 ### [Creative Park](https://creativepark.canon/fr/categories/CAT-ST01-0071/top.html)
 Ensemble de fichiers pour réaliser des **papercrafts**.
 
+***
+
 # Logiciels de conception
 ### 3D
 
@@ -78,6 +80,8 @@ Logiciel d'édition de [sprites](https://fr.wikipedia.org/wiki/Sprite_(jeu_vid%C
 ### [Sonic Pi ╒](https://sonic-pi.net/)
 Logiciel gratuit de création musicale basé sur le code. Il peut être interfacé avec Arduino via l'utilisation des logiciels *loop MIDI* et *Hairless MIDI serial*.
 
+***
+
 # Logiciels de pilotage
 
 ### [Cura ╒](https://ultimaker.com/en/products/ultimaker-cura-software)
@@ -94,6 +98,8 @@ Logiciel de contrôle de la Cameo Silhouette.
 
 ### [PE Design ╒](http://silhouettefr.fr/silhouette_studio.html)
 Logiciel de conversion de vos fichiers images en **parcours de broderie**.
+
+***
 
 # Logiciels annexes
 ### Stream
