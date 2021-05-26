@@ -96,7 +96,8 @@ Logiciel de conversion de vos fichiers images en **parcours de broderie**.
 ### [Screen Mirror](http://www.screenmirrorapp.com/)
 Logiciel qui permet de **stream** un écran de tablette vers un écran d'ordinateur.
 
-### Développement
+### Game Design
+
 ### [Godot](https://godotengine.org/)
 Moteur de jeu vidéo open source et gratuit. Permet de créer à la fois des jeux en 2 dimensions et en 3 dimensions
 
@@ -105,6 +106,11 @@ Moteur de jeu vidéo 8bits gratuit. Ce moteur de jeu vidéo complet permet à la
 
 ### [Action Bound](https://en.actionbound.com/)
 Un logiciel qui permet de créer des chasses aux trésors interactives (fonctionnant sur smartphones). Possibilité d'utiliser le GPS, le lecteur de QR Code, la boussole....
+
+### [Stencyl](http://www.stencyl.com/)
+Moteur de jeu vidéo permettant de réaliser tous types de jeux 2D via une interface de programmation visuelle (cf Scratch).
+
+### Développement
 
 ### [App inventor](http://appinventor.mit.edu/explore/)
 Logiciel en ligne permettant de développer facilement des applications android via une interface en programmation visuelle **(! Appartient à Google !)**
