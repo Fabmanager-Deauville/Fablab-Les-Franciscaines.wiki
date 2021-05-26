@@ -1,5 +1,5 @@
 # Sites ressources
-## ╒ : disponible sur les ordinateurs du Fablab
+## - ╒ - disponible sur les ordinateurs du Fablab
 
 ### Impression 3D
 
