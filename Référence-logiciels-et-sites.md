@@ -110,6 +110,9 @@ Un logiciel qui permet de créer des chasses aux trésors interactives (fonction
 ### [Stencyl](http://www.stencyl.com/)
 Moteur de jeu vidéo permettant de réaliser tous types de jeux 2D via une interface de programmation visuelle (cf Scratch).
 
+### [GB Studio](https://www.gbstudio.dev/)
+Environnement de développement de jeu vidéo sous le format Gameboy.
+
 ### Développement
 
 ### [App inventor](http://appinventor.mit.edu/explore/)
