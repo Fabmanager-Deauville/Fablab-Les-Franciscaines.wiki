@@ -6,8 +6,11 @@ Le but du lieu se résume en trois idées :
 ***
 
 Bienvenue au Fablab des Franciscaines !
+
 Vous entrez dans un espace d'atelier, merci d'en respecter les consignes.
+
 Les enfants, hors temps d'animation, doivent être accompagnés d'un adulte.
+
 L'accès à la seconde salle, est reservé aux usagers formés.
 
 
