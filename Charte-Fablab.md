@@ -11,7 +11,7 @@ Vous entrez dans un espace d'atelier, merci d'en respecter les consignes.
 
 Les enfants, hors temps d'animation, doivent être accompagnés d'un adulte.
 
-L'accès à la seconde salle, est reservé aux usagers formés.
+L'accès à la seconde salle, est réservé aux usagers formés.
 
 
 ***
