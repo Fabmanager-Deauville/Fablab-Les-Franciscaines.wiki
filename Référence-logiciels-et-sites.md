@@ -71,6 +71,9 @@ Logiciel de modélisation basse définition ou *Low Poly* permettant de créer d
 ### [Inkscape ╒](https://inkscape.org/fr/)
 Logiciel de **modélisation 2D vectorielle** libre sous licence [GNU](https://fr.wikipedia.org/wiki/Licence_publique_g%C3%A9n%C3%A9rale_GNU).
 
+### [Vectr](https://vectr.com/)
+Logiciel de **modélisation 2D vectorielle** minimaliste pour des réalisations simples.
+
 ### [Stipplegen](https://github.com/evil-mad/stipplegen/releases/tag/v2.31)
 Conversion d'une image matricielle en remplissage par lignes. Permet de générer un fichier pour un *drawbot*.
 
