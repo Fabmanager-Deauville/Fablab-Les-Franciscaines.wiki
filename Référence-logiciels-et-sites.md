@@ -122,7 +122,7 @@ Moteur de jeu vidéo 8bits gratuit. Ce moteur de jeu vidéo complet permet à la
 ### [Action Bound](https://en.actionbound.com/)
 Un logiciel qui permet de créer des chasses aux trésors interactives (fonctionnant sur smartphones). Possibilité d'utiliser le GPS, le lecteur de QR Code, la boussole....
 
-### [Stencyl](http://www.stencyl.com/)
+### [Stencyl ╒](http://www.stencyl.com/)
 Moteur de jeu vidéo permettant de réaliser tous types de jeux 2D via une interface de programmation visuelle (cf Scratch).
 
 ### [GB Studio](https://www.gbstudio.dev/)
