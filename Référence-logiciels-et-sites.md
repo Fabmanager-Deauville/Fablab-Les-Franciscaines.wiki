@@ -43,6 +43,8 @@ Ensemble de fichiers pour réaliser des **papercrafts**.
 
 plugin filetovox by zarbuz
 
+### [Rocket 3F](https://rocket3f.com/)
+
 ### [Onshape ╒](https://www.onshape.com/)
 Logiciel de **modélisation 3D paramétrique** sur navigateur. Il offre la possibilité de modéliser à plusieurs en même temps.
 
