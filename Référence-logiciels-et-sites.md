@@ -39,6 +39,10 @@ Ensemble de fichiers pour réaliser des **papercrafts**.
 # Logiciels de conception
 ### 3D
 
+### [Magicavoxel](https://ephtracy.github.io/)
+
+plugin filetovox by zarbuz
+
 ### [Onshape ╒](https://www.onshape.com/)
 Logiciel de **modélisation 3D paramétrique** sur navigateur. Il offre la possibilité de modéliser à plusieurs en même temps.
 
